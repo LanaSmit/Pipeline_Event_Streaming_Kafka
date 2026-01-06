@@ -34,3 +34,18 @@ This project works out of the box when using the [Astro CLI](https://www.astrono
 6. Manually trigger the `producer_dag` to send test messages to the Kafka topic
 
 7. See the `event_driven_dag` run and print the message to the logs.
+
+
+
+
+
+Run the following command to install the latest version of the Astro CLI directly to PATH:
+1. curl -sSL install.astronomer.io | sudo bash -s
+
+To install a specific version of the CLI, specify the version number as a flag at the end of the command. For example, to install the most recent release of the CLI, you would run:
+
+curl -sSL install.astronomer.io | sudo bash -s -- v1.36.0
+
+2. curl -sSL install.astronomer.io | sudo bash -s -- v1.36.0
+
+3. pip install apache-airflow

@@ -1,2 +1,5 @@
 project:
-    name: kafka-queue
+  name: external-event-driven-scheduling-example-project
+
+postgres:
+  port: 55432
